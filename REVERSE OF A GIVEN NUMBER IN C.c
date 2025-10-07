@@ -1,0 +1,17 @@
+#include<stdio.h>
+int main()
+{
+	int n;
+	int rev=0;
+	int remainder;
+	printf("Enter a number to reverse:");
+	scanf("%d",&n);
+	while(n!=0)
+	{
+		remainder=n%10;
+		rev=rev*10+remainder;
+		n/=10;
+	}
+	printf("Reversed number=%d",rev);
+	return 0;
+}
